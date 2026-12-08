@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColdBox | Security Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="logo" href="index.html">🛡 ColdBox</a>
+    <button class="menu-button" id="menuButton">☰</button>
+    <nav id="navigation">
+        <a class="active" href="index.html">Dashboard</a>
+        <a href="target.html">Target</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="findings.html">Findings</a>
+        <a href="report.html">Report</a>
+    </nav>
+    <button class="theme-button" id="themeButton">Change theme</button>
+</header>
+
+<main class="container">
+    <section class="welcome">
+        <p class="eyebrow">CYBERSECURITY PROJECT</p>
+        <h1>ColdBox Security Assessment</h1>
+        <p>Review security configuration evidence from an authorised practice environment.</p>
+        <a class="button" href="target.html">Start assessment →</a>
+    </section>
+
+    <section class="section">
+        <h2>Assessment overview</h2>
+        <div class="stats-grid">
+            <article class="stat-card">
+                <span>Selected target</span>
+                <strong id="dashboardTarget">Not selected</strong>
+            </article>
+            <article class="stat-card">
+                <span>Checks completed</span>
+                <strong id="dashboardChecks">0</strong>
+            </article>
+            <article class="stat-card">
+                <span>Findings recorded</span>
+                <strong id="dashboardFindings">0</strong>
+            </article>
+            <article class="stat-card">
+                <span>Last assessment</span>
+                <strong id="dashboardDate">Not started</strong>
+            </article>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Project modules</h2>
+        <div class="module-grid">
+            <a class="module-card" href="target.html">
+                <span class="module-icon">🎯</span>
+                <h3>Target information</h3>
+                <p>Record your authorised lab target and assessment details.</p>
+                <span class="module-link">Open module →</span>
+            </a>
+            <a class="module-card" href="assessment.html">
+                <span class="module-icon">🔍</span>
+                <h3>Security assessment</h3>
+                <p>Review pasted HTTP security-header evidence.</p>
+                <span class="module-link">Open module →</span>
+            </a>
+            <a class="module-card" href="findings.html">
+                <span class="module-icon">⚠️</span>
+                <h3>Security findings</h3>
+                <p>View missing security controls and recommendations.</p>
+                <span class="module-link">Open module →</span>
+            </a>
+            <a class="module-card" href="report.html">
+                <span class="module-icon">📄</span>
+                <h3>Assessment report</h3>
+                <p>Review and print your assessment report.</p>
+                <span class="module-link">Open module →</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="notice">
+        <strong>Important project limitation</strong>
+        <p>This frontend project does not connect to or scan remote servers. Its assessment is based on security-header text supplied by the user. Findings are configuration observations, not proof of an exploitable vulnerability.</p>
+    </section>
+</main>
+
+<footer>ColdBox Security Assessment · Student learning project</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
