@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColdBox | Security Findings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="logo" href="index.html">🛡 ColdBox</a>
+    <button class="menu-button" id="menuButton">☰</button>
+    <nav id="navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="target.html">Target</a>
+        <a href="assessment.html">Assessment</a>
+        <a class="active" href="findings.html">Findings</a>
+        <a href="report.html">Report</a>
+    </nav>
+    <button class="theme-button" id="themeButton">Change theme</button>
+</header>
+
+<main class="container">
+    <section class="page-heading">
+        <p class="eyebrow">MODULE 03</p>
+        <h1>Security findings</h1>
+        <p>Review the security controls that were not observed in the supplied evidence.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <span>High priority</span>
+            <strong id="highCount">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Medium priority</span>
+            <strong id="mediumCount">0</strong>
+        </article>
+        <article class="stat-card">
+            <span>Low priority</span>
+            <strong id="lowCount">0</strong>
+        </article>
+    </section>
+
+    <section class="section">
+        <div class="filter-row">
+            <h2>Recorded observations</h2>
+            <select id="severityFilter">
+                <option value="all">All priorities</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+        </div>
+        <div id="findingsList" class="results-list">
+            <p class="empty-state">No findings recorded. Run an assessment first.</p>
+        </div>
+    </section>
+
+    <div class="notice">
+        <strong>How to interpret these findings</strong>
+        <p>A missing header is a configuration observation. It does not automatically mean the application is vulnerable. Review the application context and verify the configuration with the system owner.</p>
+    </div>
+</main>
+
+<footer>ColdBox Security Assessment · Student learning project</footer>
+<script src="js/main.js"></script>
+<script src="js/findings.js"></script>
+</body>
+</html>
