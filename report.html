@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColdBox | Assessment Report</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar no-print">
+    <a class="logo" href="index.html">🛡 ColdBox</a>
+    <button class="menu-button" id="menuButton">☰</button>
+    <nav id="navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="target.html">Target</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="findings.html">Findings</a>
+        <a class="active" href="report.html">Report</a>
+    </nav>
+    <button class="theme-button" id="themeButton">Change theme</button>
+</header>
+
+<main class="container">
+    <section class="page-heading no-print">
+        <p class="eyebrow">MODULE 04</p>
+        <h1>Assessment report</h1>
+        <p>Review your saved assessment and print a copy for your project documentation.</p>
+        <button class="button" id="printReport">Print report</button>
+    </section>
+
+    <section class="panel report-panel" id="reportContent">
+        <div class="report-header">
+            <h1>🛡 ColdBox</h1>
+            <h2>Security Assessment Report</h2>
+            <p>Educational security-header configuration review</p>
+        </div>
+
+        <div class="report-details">
+            <p><strong>Lab name:</strong> <span id="reportTarget">Not supplied</span></p>
+            <p><strong>Lab URL:</strong> <span id="reportUrl">Not supplied</span></p>
+            <p><strong>Assessor:</strong> <span id="reportAssessor">Not supplied</span></p>
+            <p><strong>Assessment date:</strong> <span id="reportDate">Not available</span></p>
+        </div>
+
+        <h3>Summary</h3>
+        <div class="stats-grid">
+            <article class="stat-card"><span>Checks reviewed</span><strong id="reportChecks">0</strong></article>
+            <article class="stat-card"><span>Controls observed</span><strong id="reportPassed">0</strong></article>
+            <article class="stat-card"><span>Observations</span><strong id="reportMissing">0</strong></article>
+        </div>
+
+        <h3>Assessment observations</h3>
+        <div id="reportFindings" class="results-list">
+            <p class="empty-state">No saved assessment results.</p>
+        </div>
+
+        <h3>Scope and limitations</h3>
+        <p>This report is based only on HTTP response-header evidence manually supplied by the assessor. It does not represent a full penetration test, remote vulnerability scan, exploit validation or proof that the application is secure.</p>
+
+        <h3>Conclusion</h3>
+        <p>Review each observation with the system owner. Confirm whether the recommended security controls are appropriate for the application and its environment.</p>
+    </section>
+</main>
+
+<footer class="no-print">ColdBox Security Assessment · Student learning project</footer>
+<script src="js/main.js"></script>
+<script src="js/report.js"></script>
+</body>
+</html>
