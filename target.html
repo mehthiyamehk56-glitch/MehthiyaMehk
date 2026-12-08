@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColdBox | Target Information</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <a class="logo" href="index.html">🛡 ColdBox</a>
+    <button class="menu-button" id="menuButton">☰</button>
+    <nav id="navigation">
+        <a href="index.html">Dashboard</a>
+        <a class="active" href="target.html">Target</a>
+        <a href="assessment.html">Assessment</a>
+        <a href="findings.html">Findings</a>
+        <a href="report.html">Report</a>
+    </nav>
+    <button class="theme-button" id="themeButton">Change theme</button>
+</header>
+
+<main class="container narrow">
+    <section class="page-heading">
+        <p class="eyebrow">MODULE 01</p>
+        <h1>Target information</h1>
+        <p>Enter the details of your authorised local practice environment.</p>
+    </section>
+
+    <form id="targetForm" class="panel">
+        <label for="targetName">Lab or project name</label>
+        <input id="targetName" type="text" placeholder="Example: ColdBox Local Lab" required>
+
+        <label for="targetUrl">Lab URL</label>
+        <input id="targetUrl" type="url" placeholder="http://localhost/example" required>
+
+        <label for="assessorName">Student / assessor name</label>
+        <input id="assessorName" type="text" placeholder="Enter your name">
+
+        <label class="check-label">
+            <input id="authorised" type="checkbox" required>
+            I confirm that I have permission to assess this lab.
+        </label>
+
+        <button class="button" type="submit">Save target information</button>
+        <p id="targetMessage" class="message" aria-live="polite"></p>
+    </form>
+
+    <div class="notice">
+        <strong>Use an authorised lab only</strong>
+        <p>Do not enter websites belonging to other people or organisations unless you have explicit permission to assess them.</p>
+    </div>
+</main>
+
+<footer>ColdBox Security Assessment · Student learning project</footer>
+<script src="js/main.js"></script>
+<script src="js/target.js"></script>
+</body>
+</html>
